@@ -1,0 +1,6 @@
+config.ini
+*.ini
+*.log
+*.err
+.env*
+algorithms/runtime/
